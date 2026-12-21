@@ -106,10 +106,13 @@ Earned value uses milestone weights: a phase earns its share of the project budg
 | --- | --- |
 | [data/PMO_Messy_Dataset_PL300.xlsx](data/PMO_Messy_Dataset_PL300.xlsx) | Raw messy dataset, cleaning guide, model notes and answer key |
 | [report/PMO_Performance.pbix](report/PMO_Performance.pbix) | Power BI Desktop report |
+| [report/PMO_Performance.pdf](report/PMO_Performance.pdf) | All three pages as a PDF, for viewing without Power BI |
 | [images](images) | Page screenshots and the report background |
 | [docs](docs) | Data model, cleaning steps, DAX measures |
 
 ## How to open it
+
+To look without installing anything, open the [PDF](report/PMO_Performance.pdf). To explore the interactive report:
 
 1. Install [Power BI Desktop](https://www.microsoft.com/power-bi/desktop) (free, Windows).
 2. Download `report/PMO_Performance.pbix` and `data/PMO_Messy_Dataset_PL300.xlsx`.

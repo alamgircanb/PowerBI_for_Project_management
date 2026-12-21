@@ -36,7 +36,7 @@ flowchart LR
 
 ## Project map
 
-The 28 projects in the PMO dashboard sit in six Saskatchewan cities. Select a marker to see its project count, SPI and CPI.
+The 28 projects in the PMO dashboard sit in six Saskatchewan cities. Select a marker to see its project count, SPI and CPI. Regina and Moose Jaw are close together, so zoom in to split them.
 
 ```geojson
 {
